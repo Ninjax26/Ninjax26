@@ -29,7 +29,7 @@ I'm a Software Engineering student at **Delhi Technological University** and a *
 <table>
   <tr>
     <td>🔭 <strong>Currently building</strong></td>
-    <td><a href="https://github.com/Ninjax26/conceptgraph">ConceptGraph</a>: GraphRAG that answers from course PDFs with page-level citations</td>
+    <td><a href="https://github.com/Ninjax26/torinao">Torinao</a> — a CLI and GitHub Action that keep README screenshots and demos up to date as your UI changes.</td>
   </tr>
   <tr>
     <td>💼 <strong>Working at</strong></td>
@@ -69,6 +69,21 @@ I'm a Software Engineering student at **Delhi Technological University** and a *
 ### 🗻 Selected work
 
 <table>
+  <tr>
+    <td colspan="2" valign="top">
+      <h4><a href="https://github.com/Ninjax26/torinao">Torinao</a></h4>
+      I built Torinao so I could redesign an app without recording the same demo by hand every time. It replays the steps, shows before-and-after previews on pull requests, and updates the README after a merge.
+      <br /><br />
+      <a href="https://ninjax26.github.io/torinao/"><img src="https://raw.githubusercontent.com/Ninjax26/torinao/main/docs/before-after.webp" width="100%" alt="Torinao replays the same invoice workflow before and after a redesign, even when the button moves." /></a>
+      <br /><br />
+      <code>TypeScript</code> <code>Playwright</code> <code>GitHub Actions</code>
+      <br /><br />
+      <a href="https://ninjax26.github.io/torinao/">Website</a> ·
+      <a href="https://www.npmjs.com/package/torinao">npm</a> ·
+      <a href="https://github.com/Ninjax26/torinao">Code</a> ·
+      <a href="https://github.com/Ninjax26/conceptgraph#workspace-demo">See it in ConceptGraph</a>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://apoorvpal.tech/projects/conceptgraph-ai"><img src="https://apoorvpal.tech/images/conceptgraph-home.webp" alt="ConceptGraph landing page with a cited answer and its prerequisite path" /></a>
